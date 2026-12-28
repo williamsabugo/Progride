@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O meu registo · Progride</title>
+  <meta name="description" content="Circuito de condição física com estações por níveis, autoavaliação e registo da evolução (Educação Física, 10.º ano).">
+  <link rel="icon" href="imagens/icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+  <header class="topo">
+    <div class="topo-interior">
+      <a class="marca" href="index.html"><span class="marca-icone" aria-hidden="true">P</span> Progride</a>
+      <nav aria-label="Navegação principal"><ul class="menu"><li><a href="index.html">Início</a></li><li><a href="registo.html" aria-current="page">O meu registo</a></li><li><a href="professor.html">Guia do professor</a></li><li><a href="cartoes.html">Cartões QR</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="conteudo">
+
+    <section class="cartao" id="pagina-registo" aria-labelledby="titulo">
+      <h1 id="titulo">O meu registo</h1>
+      <p>Aqui estão os resultados guardados <strong>neste dispositivo</strong>. No fim da aula, exporta o ficheiro e entrega-o ao professor (ou envia-o pela plataforma da turma) para ser importado na folha de acompanhamento.</p>
+      <div class="campos tres nao-imprimir">
+        <div><label for="filtro-codigo">Filtrar por código</label><input type="text" id="filtro-codigo" maxlength="6" placeholder="A07"></div>
+      </div>
+      <p class="resumo" aria-live="polite"></p>
+      <div class="tabela-scroll">
+        <table class="dados">
+          <caption>Registos do circuito</caption>
+          <thead><tr><th scope="col">Data</th><th scope="col">Código</th><th scope="col">Estação</th><th scope="col">Nível</th><th scope="col">Resultado</th><th scope="col">Autoavaliação</th><th scope="col">Feedback</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="vazio nota">Ainda não há registos. Faz uma estação e guarda o teu resultado.</p>
+      <p class="controlos nao-imprimir" style="justify-content:flex-start">
+        <button type="button" id="exportar">Exportar para Excel (CSV)</button>
+        <button type="button" class="secundario" onclick="window.print()">Imprimir</button>
+        <button type="button" class="perigo" id="apagar">Apagar registos</button>
+      </p>
+      <p class="nota">Privacidade: os dados ficam só neste dispositivo, identificados por código (sem nomes), e não são enviados para nenhum servidor.</p>
+    </section>
+
+  </main>
+  <footer class="rodape">
+    <p>Progride: treina, regista, evolui · Educação Física, 10.º ano · William Lisboa Delgado Lopes · Projeto Integrador, Inovação e Tecnologia em Educação Física (FMH), 2026</p>
+    <p>Ilustrações (desenhadas por código) e páginas desenvolvidas com apoio de IA (Claude, Anthropic) e revistas pelo autor; códigos QR gerados com a biblioteca qrcode-generator (K. Arase, licença MIT). Referência curricular: <a href="https://www.dge.mec.pt/sites/default/files/es_10_educacao_fisica.pdf" target="_blank" rel="noopener">Aprendizagens Essenciais de EF, 10.º ano (DGE) <span class="sr-only">(abre num novo separador)</span></a> · <a href="#conteudo">Voltar ao topo</a></p>
+  </footer>
+  <script src="js/dados.js"></script>
+  <script src="js/qrcode.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Início · Progride</title>
+  <meta name="description" content="Circuito de condição física com estações por níveis, autoavaliação e registo da evolução (Educação Física, 10.º ano).">
+  <link rel="icon" href="imagens/icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+  <header class="topo">
+    <div class="topo-interior">
+      <a class="marca" href="index.html"><span class="marca-icone" aria-hidden="true">P</span> Progride</a>
+      <nav aria-label="Navegação principal"><ul class="menu"><li><a href="index.html" aria-current="page">Início</a></li><li><a href="registo.html">O meu registo</a></li><li><a href="professor.html">Guia do professor</a></li><li><a href="cartoes.html">Cartões QR</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="conteudo">
+
+    <section class="cartao heroi">
+      <p><span class="etiqueta">Educação Física · 10.º ano</span></p>
+      <h1>Progride</h1>
+      <p class="lead" style="margin-top:-6px"><strong>Treina, regista, evolui.</strong></p>
+      <p class="lead">Um circuito de condição física em que <strong>tu escolhes o nível</strong>, <strong>corriges a tua execução</strong> e <strong>acompanhas a tua evolução</strong>.</p>
+      <p><a class="botao" href="estacao-abdominais.html">Começar na estação 1</a></p>
+    </section>
+
+    <section class="cartao" aria-labelledby="como-funciona">
+      <h2 id="como-funciona">Como funciona</h2>
+      <ol class="passos">
+        <li><strong>Lê o código QR</strong> da estação com o telemóvel e vê como se faz o exercício.</li>
+        <li><strong>Escolhe o teu nível</strong>, trabalha com o temporizador e faz a autoavaliação.</li>
+        <li><strong>Regista o resultado</strong>: a página diz-te se deves manter, melhorar a técnica ou subir de nível.</li>
+      </ol>
+    </section>
+
+    <section class="cartao" aria-labelledby="mapa">
+      <h2 id="mapa">As 6 estações</h2>
+      <p>Cada estação trabalha uma capacidade física avaliada no programa FITescola. Segue a ordem indicada pelo professor.</p>
+      <ul class="grelha-estacoes"><li><a href="estacao-abdominais.html"><span class="num" aria-hidden="true">1</span><span><strong>Abdominais</strong><span class="sub">Força e resistência abdominal</span></span></a></li><li><a href="estacao-flexoes.html"><span class="num" aria-hidden="true">2</span><span><strong>Flexões de braços</strong><span class="sub">Força dos membros superiores</span></span></a></li><li><a href="estacao-agachamento.html"><span class="num" aria-hidden="true">3</span><span><strong>Agachamento</strong><span class="sub">Força dos membros inferiores</span></span></a></li><li><a href="estacao-flexibilidade.html"><span class="num" aria-hidden="true">4</span><span><strong>Flexibilidade</strong><span class="sub">Flexibilidade dos membros inferiores</span></span></a></li><li><a href="estacao-agilidade.html"><span class="num" aria-hidden="true">5</span><span><strong>Agilidade</strong><span class="sub">Agilidade e coordenação</span></span></a></li><li><a href="estacao-resistencia.html"><span class="num" aria-hidden="true">6</span><span><strong>Resistência</strong><span class="sub">Resistência aeróbia</span></span></a></li></ul>
+    </section>
+
+    <section class="cartao" aria-labelledby="porque">
+      <h2 id="porque">Porque é que isto importa?</h2>
+      <p>Nas Aprendizagens Essenciais, a aptidão física é avaliada pela Zona Saudável do FITescola. Este circuito ajuda-te a <strong>treinar entre avaliações</strong> e a perceber o que tens de melhorar, com segurança e ao teu ritmo.</p>
+      <p>As estações não precisam de material especial, por isso também podes treinar <strong>em casa</strong> (por exemplo, se a escola fechar, como na pandemia de COVID-19): treina, regista e envia o teu ficheiro ao professor.</p>
+      <p class="nota">Sem dor: se algum exercício provocar dor, para e avisa o professor. Há sempre uma alternativa de nível 1.</p>
+    </section>
+
+  </main>
+  <footer class="rodape">
+    <p>Progride: treina, regista, evolui · Educação Física, 10.º ano · William Lisboa Delgado Lopes · Projeto Integrador, Inovação e Tecnologia em Educação Física (FMH), 2026</p>
+    <p>Ilustrações (desenhadas por código) e páginas desenvolvidas com apoio de IA (Claude, Anthropic) e revistas pelo autor; códigos QR gerados com a biblioteca qrcode-generator (K. Arase, licença MIT). Referência curricular: <a href="https://www.dge.mec.pt/sites/default/files/es_10_educacao_fisica.pdf" target="_blank" rel="noopener">Aprendizagens Essenciais de EF, 10.º ano (DGE) <span class="sr-only">(abre num novo separador)</span></a> · <a href="#conteudo">Voltar ao topo</a></p>
+  </footer>
+  <script src="js/dados.js"></script>
+  <script src="js/qrcode.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

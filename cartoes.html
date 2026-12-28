@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cartões QR · Progride</title>
+  <meta name="description" content="Circuito de condição física com estações por níveis, autoavaliação e registo da evolução (Educação Física, 10.º ano).">
+  <link rel="icon" href="imagens/icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+  <header class="topo">
+    <div class="topo-interior">
+      <a class="marca" href="index.html"><span class="marca-icone" aria-hidden="true">P</span> Progride</a>
+      <nav aria-label="Navegação principal"><ul class="menu"><li><a href="index.html">Início</a></li><li><a href="registo.html">O meu registo</a></li><li><a href="professor.html">Guia do professor</a></li><li><a href="cartoes.html" aria-current="page">Cartões QR</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="conteudo">
+
+    <section class="cartao nao-imprimir" aria-labelledby="titulo">
+      <h1 id="titulo">Cartões QR das estações</h1>
+      <p>Imprime um cartão por estação (dois por folha A4) e afixa-o junto ao material. Cada código abre a página da estação no telemóvel do aluno.</p>
+      <div class="campos">
+        <div><label for="endereco-base">Endereço onde o site está publicado</label>
+          <input type="url" id="endereco-base" placeholder="https://exemplo.github.io/circuito/">
+          <p class="ajuda">Se abrires esta página a partir do site publicado, o endereço é preenchido automaticamente. Ver o ficheiro Instrucoes.pdf.</p></div>
+      </div>
+      <p class="destaque aviso-endereco" hidden>Para os códigos QR funcionarem no telemóvel, o site tem de estar publicado num endereço da Internet (a partir do computador local, o telemóvel não o consegue abrir).</p>
+      <p><button type="button" id="imprimir">Imprimir cartões</button></p>
+    </section>
+    <div id="pagina-cartoes"><div class="folha-cartoes"><article class="cartao-qr" data-pagina="estacao-abdominais.html" data-nome="Abdominais"><p class="qr-num">1</p><h2>Abdominais</h2><p class="qr-cap">Força e resistência abdominal</p><div class="qr"></div><p class="qr-inst">Lê o código com a câmara do telemóvel</p><p class="url"></p><p class="qr-reg">Sem telemóvel? Nível: ____ Resultado: ____ Autoavaliação: ___/3</p></article><article class="cartao-qr" data-pagina="estacao-flexoes.html" data-nome="Flexões de braços"><p class="qr-num">2</p><h2>Flexões de braços</h2><p class="qr-cap">Força dos membros superiores</p><div class="qr"></div><p class="qr-inst">Lê o código com a câmara do telemóvel</p><p class="url"></p><p class="qr-reg">Sem telemóvel? Nível: ____ Resultado: ____ Autoavaliação: ___/3</p></article><article class="cartao-qr" data-pagina="estacao-agachamento.html" data-nome="Agachamento"><p class="qr-num">3</p><h2>Agachamento</h2><p class="qr-cap">Força dos membros inferiores</p><div class="qr"></div><p class="qr-inst">Lê o código com a câmara do telemóvel</p><p class="url"></p><p class="qr-reg">Sem telemóvel? Nível: ____ Resultado: ____ Autoavaliação: ___/3</p></article><article class="cartao-qr" data-pagina="estacao-flexibilidade.html" data-nome="Flexibilidade"><p class="qr-num">4</p><h2>Flexibilidade</h2><p class="qr-cap">Flexibilidade dos membros inferiores</p><div class="qr"></div><p class="qr-inst">Lê o código com a câmara do telemóvel</p><p class="url"></p><p class="qr-reg">Sem telemóvel? Nível: ____ Resultado: ____ Autoavaliação: ___/3</p></article><article class="cartao-qr" data-pagina="estacao-agilidade.html" data-nome="Agilidade"><p class="qr-num">5</p><h2>Agilidade</h2><p class="qr-cap">Agilidade e coordenação</p><div class="qr"></div><p class="qr-inst">Lê o código com a câmara do telemóvel</p><p class="url"></p><p class="qr-reg">Sem telemóvel? Nível: ____ Resultado: ____ Autoavaliação: ___/3</p></article><article class="cartao-qr" data-pagina="estacao-resistencia.html" data-nome="Resistência"><p class="qr-num">6</p><h2>Resistência</h2><p class="qr-cap">Resistência aeróbia</p><div class="qr"></div><p class="qr-inst">Lê o código com a câmara do telemóvel</p><p class="url"></p><p class="qr-reg">Sem telemóvel? Nível: ____ Resultado: ____ Autoavaliação: ___/5</p></article></div></div>
+    <style>
+      .folha-cartoes { display: grid; gap: 14px; }
+      .cartao-qr { background:#fff; border:3px solid var(--verde); border-radius:14px; padding:16px; text-align:center; break-inside:avoid; page-break-inside:avoid; }
+      .cartao-qr .qr-num { width:60px; height:60px; margin:0 auto 4px; border-radius:50%; background:var(--laranja); color:#fff; font-size:32px; font-weight:bold; display:grid; place-items:center; }
+      .cartao-qr h2 { font-size:30px; margin:4px 0 0; }
+      .cartao-qr .qr { width:210px; margin:10px auto; }
+      .cartao-qr .qr svg { width:100%; height:auto; }
+      .cartao-qr .url { font-size:11px; color:var(--texto-suave); word-break:break-all; }
+      .cartao-qr .qr-reg { border-top:1px dashed var(--linha); padding-top:8px; font-size:14px; }
+      @media (min-width:700px) { .folha-cartoes { grid-template-columns:1fr 1fr; } }
+      @media print {
+        @page { size: A4; margin: 10mm; }
+        main { padding:0 !important; margin:0 !important; }
+        .cartao-qr:nth-child(2n) { break-after: page; page-break-after: always; }
+        .folha-cartoes { grid-template-columns:1fr; gap:0; }
+        .cartao-qr { height:128mm; margin:0 0 5mm; box-sizing:border-box; display:flex; flex-direction:column; justify-content:center; }
+        .cartao-qr .qr { width:62mm; }
+      }
+    </style>
+
+  </main>
+  <footer class="rodape">
+    <p>Progride: treina, regista, evolui · Educação Física, 10.º ano · William Lisboa Delgado Lopes · Projeto Integrador, Inovação e Tecnologia em Educação Física (FMH), 2026</p>
+    <p>Ilustrações (desenhadas por código) e páginas desenvolvidas com apoio de IA (Claude, Anthropic) e revistas pelo autor; códigos QR gerados com a biblioteca qrcode-generator (K. Arase, licença MIT). Referência curricular: <a href="https://www.dge.mec.pt/sites/default/files/es_10_educacao_fisica.pdf" target="_blank" rel="noopener">Aprendizagens Essenciais de EF, 10.º ano (DGE) <span class="sr-only">(abre num novo separador)</span></a> · <a href="#conteudo">Voltar ao topo</a></p>
+  </footer>
+  <script src="js/dados.js"></script>
+  <script src="js/qrcode.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

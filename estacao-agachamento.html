@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agachamento · Progride</title>
+  <meta name="description" content="Circuito de condição física com estações por níveis, autoavaliação e registo da evolução (Educação Física, 10.º ano).">
+  <link rel="icon" href="imagens/icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-estacao="agachamento">
+  <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+  <header class="topo">
+    <div class="topo-interior">
+      <a class="marca" href="index.html"><span class="marca-icone" aria-hidden="true">P</span> Progride</a>
+      <nav aria-label="Navegação principal"><ul class="menu"><li><a href="index.html">Início</a></li><li><a href="registo.html">O meu registo</a></li><li><a href="professor.html">Guia do professor</a></li><li><a href="cartoes.html">Cartões QR</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="conteudo">
+
+    <section class="cartao" aria-labelledby="titulo">
+      <div class="cab-estacao">
+        <span class="num" aria-hidden="true">3</span>
+        <div>
+          <p style="margin:0"><span class="etiqueta">Estação 3 de 6</span> <span class="etiqueta-suave">Força dos membros inferiores</span></p>
+          <h1 id="titulo">Agachamento</h1>
+        </div>
+      </div>
+      <p class="destaque"><strong>Objetivo:</strong> Fortalecer pernas e glúteos com uma técnica que protege os joelhos e as costas.</p>
+      <p class="nota">Ligação ao FITescola: Aptidão neuromuscular · força inferior (ligação ao teste da impulsão).</p>
+    </section>
+
+    <div class="colunas">
+      <section class="cartao" aria-labelledby="como">
+        <h2 id="como">1. Como se faz</h2>
+        <figure class="figura">
+          <img src="imagens/estacao-agachamento.png" alt="Dois painéis em vista lateral. Início: aluno de pé. Fim: agachado, ancas para trás, braços à frente e costas direitas. Números 1 a 3 assinalam as componentes críticas." width="940" height="350">
+          <figcaption>Os números na imagem correspondem às componentes críticas da lista.</figcaption>
+        </figure>
+        <h3>Componentes críticas</h3>
+        <ol class="componentes"><li>Os joelhos seguem a direção das pontas dos pés (não fecham para dentro).</li><li>Calcanhares sempre apoiados no chão.</li><li>Costas direitas e peito aberto: as ancas vão para trás, como se fosses sentar.</li></ol>
+        
+      </section>
+
+      <section class="cartao" aria-labelledby="erros">
+        <h2 id="erros">2. Erros comuns e como corrigir</h2>
+        <div class="tabela-scroll"><table class="erros">
+          <caption class="sr-only">Erros comuns na estação Agachamento e respetiva correção</caption>
+          <thead><tr><th scope="col">Se acontecer…</th><th scope="col">Corrige assim</th></tr></thead>
+          <tbody><tr><td>Os joelhos fecham para dentro.</td><td>Empurra os joelhos para fora, na linha dos pés.</td></tr><tr><td>Os calcanhares levantam.</td><td>Afasta os pés à largura dos ombros e leva o peso para os calcanhares.</td></tr><tr><td>Curvar as costas.</td><td>Olha em frente e estende os braços à frente para equilibrar.</td></tr></tbody>
+        </table></div>
+      </section>
+    </div>
+
+    <section class="cartao" aria-labelledby="niveis">
+      <h2 id="niveis">3. Escolhe o teu nível</h2>
+      <p>Começa no nível em que consegues cumprir <strong>todas</strong> as componentes críticas. Não há níveis «melhores»: o importante é progredir a partir de onde estás.</p>
+      <p class="destaque"><strong>Como se mede o resultado:</strong> Conta as repetições corretas que fazes nos 40 s da série. Repetições sem as componentes críticas não contam.</p>
+      <div class="niveis"><div class="nivel nivel-1"><h3><span class="etiqueta-suave">Nível 1</span> Iniciação</h3><p>Sentar e levantar de um banco, sem usar as mãos.</p><p class="meta">Meta para subir: 12 repetições em 40 s, com a autoavaliação completa, em 2 sessões seguidas.</p></div><div class="nivel nivel-2"><h3><span class="etiqueta-suave">Nível 2</span> Intermédio</h3><p>Agachamento livre até as coxas ficarem paralelas ao chão.</p><p class="meta">Meta para subir: 15 repetições em 40 s, com a autoavaliação completa, em 2 sessões seguidas.</p></div><div class="nivel nivel-3"><h3><span class="etiqueta-suave">Nível 3</span> Avançado</h3><p>Agachamento com salto vertical e aterragem suave.</p><p class="meta">Meta para subir: 12 repetições em 40 s, com a autoavaliação completa, em 2 sessões seguidas.</p></div></div>
+    </section>
+
+    <section class="cartao temporizador" aria-labelledby="tempo">
+      <h2 id="tempo">4. Temporizador</h2>
+      <p class="fase" aria-hidden="true">Pronto a começar</p>
+      <p class="mostrador" aria-hidden="true">00:40</p>
+      <div class="barra" aria-hidden="true"><span></span></div>
+      <p class="sr-only aviso-vivo" aria-live="assertive"></p>
+      <div class="controlos">
+        <button type="button" data-acao="iniciar">Iniciar</button>
+        <button type="button" class="secundario" data-acao="parar">Pausa</button>
+        <button type="button" class="secundario" data-acao="repor">Repor</button>
+      </div>
+      <div class="opcoes-tempo">
+        <input type="hidden" name="trabalho" value="40"><p class="nota" style="margin:0;align-self:end">Trabalho: <strong>40 s</strong> (fixo)</p>
+        <label>Pausa <select name="pausa"><option value="15">15 s</option><option value="20" selected>20 s</option><option value="30">30 s</option></select></label>
+        <label>Séries <select name="series"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option></select></label>
+      </div>
+      <p class="nota">O tempo de trabalho é sempre 40 s para que as metas dos níveis e os teus resultados de semana para semana sejam comparáveis. A pausa e o n.º de séries são indicados pelo professor. Há um sinal sonoro no início e no fim de cada fase.</p>
+    </section>
+
+    <div class="colunas">
+      <section class="cartao" aria-labelledby="autoav">
+        <h2 id="autoav">5. Autoavaliação</h2>
+        <form class="autoavaliacao">
+          <fieldset class="verificacao">
+            <legend>Na última série, cumpri…</legend>
+            <label><input type="checkbox" name="c1" data-curto="Componente 1." data-dica="Empurra os joelhos para fora, na linha dos pés."> <span><strong>1.</strong> Os joelhos seguem a direção das pontas dos pés (não fecham para dentro).</span></label><label><input type="checkbox" name="c2" data-curto="Componente 2." data-dica="Afasta os pés à largura dos ombros e leva o peso para os calcanhares."> <span><strong>2.</strong> Calcanhares sempre apoiados no chão.</span></label><label><input type="checkbox" name="c3" data-curto="Componente 3." data-dica="Olha em frente e estende os braços à frente para equilibrar."> <span><strong>3.</strong> Costas direitas e peito aberto: as ancas vão para trás, como se fosses sentar.</span></label>
+          </fieldset>
+          <button type="submit">Ver o meu feedback</button>
+          <div class="feedback" role="status" aria-live="polite"></div>
+        </form>
+      </section>
+
+      <section class="cartao" aria-labelledby="registo">
+        <h2 id="registo">6. Regista o teu resultado</h2>
+        <form class="registo">
+          <p class="nota aviso-armazenamento" hidden>Este navegador não permite guardar dados: anota o resultado no cartão da estação.</p>
+          <div class="campos">
+            <div><label for="reg-codigo">O teu código de aluno</label>
+              <input type="text" id="reg-codigo" inputmode="text" autocomplete="off" maxlength="6" placeholder="A07" aria-describedby="ajuda-codigo">
+              <p class="ajuda" id="ajuda-codigo">Usa o código dado pelo professor. Não escrevas o teu nome.</p></div>
+            <div><label for="reg-nivel">Nível que fizeste</label>
+              <select id="reg-nivel"><option value="1">Nível 1 · Iniciação</option><option value="2">Nível 2 · Intermédio</option><option value="3">Nível 3 · Avançado</option></select></div>
+            <div><label for="reg-resultado">Resultado da última série (repetições)</label>
+              <input type="number" id="reg-resultado" min="0" max="200" inputmode="numeric"></div>
+            <div><label for="reg-autoav">Autoavaliação</label>
+              <input type="text" id="reg-autoav" readonly value="—" aria-describedby="ajuda-autoav">
+              <p class="ajuda" id="ajuda-autoav">Preenchido automaticamente pela autoavaliação.</p></div>
+          </div>
+          <p style="margin-top:12px"><button type="submit">Guardar e ver o feedback</button></p>
+          <div class="feedback" role="status" aria-live="polite"></div>
+        </form>
+      </section>
+    </div>
+    <nav class="cartao nao-imprimir" aria-label="Outras estações"><p style="margin:0;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><a href="estacao-flexoes.html">← Estação 2: Flexões de braços</a><a href="estacao-flexibilidade.html">Estação 4: Flexibilidade →</a></p></nav>
+
+  </main>
+  <footer class="rodape">
+    <p>Progride: treina, regista, evolui · Educação Física, 10.º ano · William Lisboa Delgado Lopes · Projeto Integrador, Inovação e Tecnologia em Educação Física (FMH), 2026</p>
+    <p>Ilustrações (desenhadas por código) e páginas desenvolvidas com apoio de IA (Claude, Anthropic) e revistas pelo autor; códigos QR gerados com a biblioteca qrcode-generator (K. Arase, licença MIT). Referência curricular: <a href="https://www.dge.mec.pt/sites/default/files/es_10_educacao_fisica.pdf" target="_blank" rel="noopener">Aprendizagens Essenciais de EF, 10.º ano (DGE) <span class="sr-only">(abre num novo separador)</span></a> · <a href="#conteudo">Voltar ao topo</a></p>
+  </footer>
+  <script src="js/dados.js"></script>
+  <script src="js/qrcode.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
